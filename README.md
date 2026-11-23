@@ -41,21 +41,33 @@ own standard library, no external dependencies.
 
 ## NyxOS — a custom operating system
 
-A kernel from scratch in C + assembly, with no Linux/BSD or any
-existing kernel underneath — not for practicality, but to control
-every level of the system personally, starting from the first byte
-after the bootloader. Interrupts, a physical memory manager and
-paging, its own filesystem (NyxFS), Ring 3 (userspace) with a
-preemptive scheduler, a graphical VESA/GOP mode with a window manager
-and desktop, networking (PCI/RTL8139/lwIP — DHCP/DNS/TCP/HTTP), its
-own package format and package manager, a minimal browser, user
-accounts, a real-disk GPT installer, USB (UHCI) with a real HID
-keyboard and mouse (boot protocol), real ACPI power-off/reboot that
-works under UEFI too (via a Multiboot2 handoff from GRUB), and a small
-user-space C library with file syscalls — so programs are written in
-plain C against NyxFS, not hand-assembled.
+The **NyxCore** kernel, written from scratch in C + assembly with no Linux/BSD or any existing kernel underneath — not
+for practicality, but to control every level of the system personally, starting from the first byte after the
+bootloader. The same kernel builds for both 32- and 64-bit x86 (32-bit programs run on the 64-bit kernel in
+compatibility mode) and supports multiple CPU cores, IOAPIC, its own NyxFS filesystem with AES-XTS encryption, reading
+FAT/exFAT/NTFS (and writing FAT) on USB sticks and ext4 from a Linux partition (with journal replay), USB 3 (xHCI, hubs,
+hot-plug), networking (RTL8139/e1000, lwIP, HTTPS with TLS 1.3), Intel HDA sound, Bluetooth, ACPI S3 sleep and its own
+AML interpreter (lid, battery), and A/B kernel updates with automatic rollback. On top of it runs **NyxOS**: a desktop
+with windows, a scriptable Terminal, files, a browser, an installer, a Game Center with an overlay, "X-ray" (what the
+kernel is doing right now), **SoulKey** (recognises the owner by typing and mouse rhythm and switches to a separate
+guest environment), "when → if → do" scenarios, and `.nyxapp` apps with permissions and signatures. Everything is
+checked by actually booting it in QEMU, not just by compiling.
 
-- **[NyxOS-releases](https://github.com/Faneraiy14/NyxOS-releases)** — ready-to-download ISO; source code lives in a separate private repo.
+- **[NyxOS-releases](https://github.com/Faneraiy14/NyxOS-releases)** — ready-to-download ISO; source code lives in separate private repos.
+- **[nyx-sdk](https://github.com/Faneraiy14/nyx-sdk)** — the public SDK for NyxOS programs (zlib): headers, build tooling, ABI check, examples.
+
+## NyxTone — a music-making studio
+
+A digital audio workstation in C++20: the engine has no Qt dependency (so it runs on Windows and NyxOS too), the UI is
+Qt 6. Multitrack recording of vocals and instruments (loop recording with takes and comping), its own synths (piano,
+electric piano, bass, pad, lead, drums) and SoundFont playback, a piano roll, MIDI files and quantize, effects with its
+own DSP (EQ, compressor with sidechain, gate, de-esser, delay, reverb, limiter, saturation, chorus, flanger, phaser,
+pitch correction), a mixer with buses and sends, automation of any parameter, a headphone cue mix, multichannel audio
+interfaces and MIDI learn, autosave with crash recovery, and export to WAV/FLAC/OGG/MP3 and stems. Audio runs through
+JACK/PipeWire, ALSA and WASAPI on Windows; the same program runs on NyxOS. The engine follows real-time rules (no locks
+or allocations on the audio thread), and the tests measure the sound itself — dB at a frequency, echo timing, identical
+output regardless of block size. Closed source; builds for Windows, Linux (.deb) and NyxOS will be published in a
+separate public releases repo.
 
 ## HEXFALL — a mobile arena game on my own engine
 
