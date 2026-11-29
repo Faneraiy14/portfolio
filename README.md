@@ -25,8 +25,6 @@ in the language itself.
 - **[NyxilumNode](https://github.com/Faneraiy14/NyxilumNode)** — the standalone runtime (`nx file.nx`), plus a package manager (`nx install owner/repo`). Ships as a ready `.exe` — no .NET install needed.
 - **[NyxilumMcp](https://github.com/Faneraiy14/NyxilumMcp)** — an MCP server so an AI assistant can compile, run, lint, and REPL-eval `.nx` code directly, sandboxed.
 - **[nyxilum-assert](https://github.com/Faneraiy14/nyxilum-assert)** — an assertion library for testing NyxilumLang code.
-- **[NyxilumEngine](https://github.com/Faneraiy14/NyxilumEngine)** — a small 2D game engine, GameObject/Component-style, scripted entirely in NyxilumLang (no embedded scripting language) — comes with a playable dodge-the-falling-blocks example. The engine's own logic (GameObject/Scene/collisions) is plain, cross-platform NyxilumLang; only the actual rendered game window needs Windows (Windows Forms).
-- **[nyxilum-engine-mcp](https://github.com/Faneraiy14/nyxilum-engine-mcp)** — an MCP server for NyxilumEngine — run its examples/tests and query the API reference directly.
 
 ## Built with Nyxilum
 
@@ -103,7 +101,7 @@ about it.
 - **[nyxilum-memory-mcp](https://github.com/Faneraiy14/nyxilum-memory-mcp)** — "detail memory" for long AI-coding sessions, written in pure NyxilumLang (also under Built with Nyxilum): it keeps the *why* (decisions and reasons, rejected options, side findings, nuances), pulls back only what the current task needs (own scoring, no libraries), and archives/deletes old entries only with the human's confirmation (a one-time phrase for real deletion).
 - **[ci-watch-mcp](https://github.com/Faneraiy14/ci-watch-mcp)** — waits for a GitHub Actions run to finish and reports the result, so an AI doesn't have to poll.
 
-*(Cross-listed, since they are MCP servers too: NyxilumMcp and nyxilum-engine-mcp are under Nyxilum above; nyxilum-memory-mcp is also under Built with Nyxilum — it is written entirely in NyxilumLang.)*
+*(Cross-listed, since they are MCP servers too: NyxilumMcp is under Nyxilum above; nyxilum-memory-mcp is also under Built with Nyxilum — it is written entirely in NyxilumLang.)*
 
 ## Dev tools
 
