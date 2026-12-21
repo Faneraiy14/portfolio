@@ -6,6 +6,7 @@ A map of what I've built — [github.com/Faneraiy14](https://github.com/Faneraiy
 Grouped by what they actually are, not by when I made them.
 
 I release all of this under my personal brand, Nyxilum — **[About Nyxilum](NYXILUM.md)**.
+Nyxilum is not a registered company; it's the name I use for my projects.
 
 ## Portfolio site
 
