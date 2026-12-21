@@ -5,6 +5,8 @@
 A map of what I've built — [github.com/Faneraiy14](https://github.com/Faneraiy14).
 Grouped by what they actually are, not by when I made them.
 
+About the brand I release them under — **[About Nyxilum](NYXILUM.md)**.
+
 ## Portfolio site
 
 **[my-hub.luchezarikcentr.com](https://my-hub.luchezarikcentr.com)** — a subdomain
