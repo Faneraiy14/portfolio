@@ -1,9 +1,11 @@
 # About Nyxilum
 
+> Nyxilum is not a registered company; it's the name I use for my projects.
+
 *[Українською](NYXILUM.uk.md) · [← back to the project list](README.md)*
 
 **Nyxilum by Faneraiy14** is my personal brand, the name I release my projects under.
-Nyxilum is not a registered company; it's the name I use for my projects. It isn't a team either: I come up with, write and ship everything under this name myself —
+It isn't a team: I come up with, write and ship everything under this name myself —
 Sviatoslav, [Faneraiy14](https://github.com/Faneraiy14) on GitHub.
 
 At its core is my own programming language, [NyxilumLang](https://github.com/Faneraiy14/NyxilumLang).
