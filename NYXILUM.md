@@ -14,7 +14,7 @@ foundation, a look, and the ability to work together.
 
 ### Foundation
 
-- **[NyxilumLang](https://github.com/Faneraiy14/NyxilumLang)** — a programming language built from scratch: compiler, its own VM, standard library, package manager, and native compilation to x86 and ARM64. Details are in the [project list](README.md#nyxilum--my-own-programming-language).
+- **[NyxilumLang](https://github.com/Faneraiy14/NyxilumLang)** — a programming language built from scratch: compiler, its own VM, standard library, package manager, and native compilation to x86 and ARM64. Details are in the [project list](README.md#nyxilumlang--my-own-programming-language).
 - **Rama** — an app framework for NyxilumLang with no embedded browser: the UI is drawn on the language's own canvas, not in Chromium. CSS-like styled widgets, flex layout, light and dark themes, and a drag-and-drop window editor that saves plain `.nx` code. Source is private for now.
 
 ### Apps
