@@ -5,6 +5,8 @@
 Карта того, що я зробив — [github.com/Faneraiy14](https://github.com/Faneraiy14).
 Згруповано за тим, що це реально таке, а не за тим, коли зроблено.
 
+Про бренд, під яким я це випускаю, — **[Про Nyxilum](NYXILUM.uk.md)**.
+
 ## Сайт-портфоліо
 
 **[my-hub.luchezarikcentr.com](https://my-hub.luchezarikcentr.com)** — піддомен
