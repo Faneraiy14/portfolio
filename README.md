@@ -21,7 +21,7 @@ Two modes in one language: dynamic (a bytecode compiler + virtual machine) and
 system — static types, pointers and direct machine code, like C. Self-hosted: the
 compiler, the virtual machine and the tools are written in the language itself, no
 .NET needed. It has its own TLS 1.3, HTTP, databases, canvas and 3D, with no
-third-party libraries. You can learn it right in the terminal: `nx learn` is 37 tasks
+third-party libraries. You can learn it right in the terminal: `nx learn` is 42 tasks
 (in Ukrainian) with automatic checks, from the first line to memory, trees and the Game of Life.
 
 - **[NyxilumLang](https://github.com/Faneraiy14/NyxilumLang)** — the language: compiler, VM, 200+ built-in functions (math, strings, HTTP + WebSocket server, a cross-platform 2D canvas with its own bitmap font and mouse/keyboard events on top of its own dependency-free X11 client, GUI, concurrency, an embedded DB, OS process control, zip/regex). Also compiles straight to native machine code with no VM at all: to x86 — real modules of a hobby OS kernel are written in it, compiled this way, and boot in QEMU — and to ARM64 for Android/Linux phones (dynamic values, most of its native standard library written in NyxilumLang itself, verified on a real phone). Android apps are built on top of a small fixed Java "translator", with all app logic in NyxilumLang. Ships its own PostgreSQL and MySQL/MariaDB clients written in the language itself on top of raw TCP — including SCRAM-SHA-256 / caching_sha2 auth and all the crypto (SHA-1/SHA-256/MD5/HMAC/PBKDF2) with no native library.
